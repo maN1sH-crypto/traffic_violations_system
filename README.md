@@ -98,6 +98,4 @@ Violation counts and vehicle tracking state are kept in memory and reset when a 
 - Vehicle IDs and violation counts are session-level tracking results, not persistent identities.
 - The database connection settings are currently hard-coded in `config.py`; configure them for your environment and avoid committing credentials.
 
-## License
 
-No license file is currently included. Add a license before redistributing this project or its model weights.
