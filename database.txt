@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS traffic_system;
+USE traffic_system;
+
+CREATE TABLE IF NOT EXISTS violations (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    vehicle_id INT,
+    violation_type VARCHAR(50),
+    license_plate VARCHAR(50),
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE KEY unique_violation (vehicle_id, violation_type)
+);
